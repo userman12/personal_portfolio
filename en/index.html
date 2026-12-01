@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <!-- Se cambia lo script inline del tema, anche di uno spazio, va ricalcolato l'hash -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QjVllmgOPru5DSTM/R73GkavG6cu/lMU3iCTtUnxRhs='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Luca Dianti | Freelance Digital Project Manager &amp; Product Owner</title>
   <meta name="description" content="Freelance Digital Project Manager and Product Owner. I take digital products from 0 to 1 and build them too: full-stack web development, automations and AI integrations.">
@@ -27,7 +30,7 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../style.css?v=58">
+  <link rel="stylesheet" href="../style.css?v=59">
   <script>
     try {
       const t = localStorage.getItem('theme');
@@ -41,7 +44,7 @@
 </head>
 <body>
   <div class="backdrop" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span><span class="ring"></span></div>
-  <div class="dock lg-glass" data-lens>
+  <div class="dock lg-glass" data-lens role="region" aria-label="Language, theme and contact">
     <nav class="lang mono" aria-label="Language">
       <a href="../" hreflang="it" lang="it">IT</a>
       <a href="./" hreflang="en" aria-current="page">EN</a>
@@ -86,7 +89,7 @@
         </a>
         <a class="btn btn-line" href="mailto:luca.digitalpm@gmail.com?subject=New%20project">Email me</a>
       </div>
-      <p class="cta-hint">A free, no-obligation 30-minute intro call to see how I can help.</p>
+      <p class="cta-hint">A free, no-obligation 30-minute intro call to see how I can help. I use your data to reply and manage the call: <a href="privacy/">privacy notice</a>.</p>
       <div class="cta-foot">
         <span class="mono mail">luca.digitalpm@<wbr>gmail.com</span>
         <div class="contact-row">
@@ -245,12 +248,13 @@
       <li><a href="mailto:luca.digitalpm@gmail.com">Email</a></li>
       <li><a href="https://www.linkedin.com/in/itpm222/" target="_blank" rel="noopener">LinkedIn</a></li>
       <li><a href="https://github.com/userman12" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="privacy/">Privacy and cookies</a></li>
     </ul>
   </footer>
 
   <!-- Senza defer: posiziona la pagina prima del primo disegno (vedi rel="expect" nell'head) -->
   <script src="../main.js?v=15"></script>
   <div id="ready" hidden></div>
-  <script src="../glass.js?v=5" defer></script>
+  <script src="../glass.js?v=7" defer></script>
 </body>
 </html>

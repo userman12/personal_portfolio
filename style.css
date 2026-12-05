@@ -401,6 +401,7 @@ h1 { font: 500 clamp(2.5rem, 7vw, 4.5rem)/1 var(--font-head); letter-spacing: -0
 .eu-hero { margin-bottom: 2rem; }
 .eu-hero img { display: block; width: 100%; max-width: 560px; height: auto; }
 .legal .eu-note { margin-top: 2rem; font-size: .875rem; color: var(--muted); }
+.legal .eu-note + .eu-note { margin-top: .5rem; }
 .eu-foot { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; margin-top: .5rem; padding-block: 1rem; border-top: 1px solid var(--line); }
 .eu-foot img { display: block; height: 48px; width: auto; max-width: none; }
 @media (max-width: 519px) { .eu-foot img { height: 64px; } }

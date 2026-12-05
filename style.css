@@ -394,16 +394,16 @@ h1 { font: 500 clamp(2.5rem, 7vw, 4.5rem)/1 var(--font-head); letter-spacing: -0
 .legal :is(th, td) { padding: .5rem .75rem .5rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 
 /* Sostegno UE: blocco loghi ufficiale PN GDL. Mai deformarlo, ritagliarlo o ricolorarlo: si fissa solo una dimensione.
-   Positivo nel tema chiaro, negativo nello scuro (predefinito); sotto i 480 px la versione verticale del kit. */
+   Positivo nel tema chiaro, negativo nello scuro (predefinito); sotto i 520 px la versione verticale del kit.
+   Footer a fondo pieno, a tutta larghezza, sopra le forme decorative: niente forme dietro i loghi. */
+.site-foot { background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax -100vmax); }
 [data-theme="light"] .eu-neg, :root:not([data-theme="light"]) .eu-pos { display: none; }
 .eu-hero { margin-bottom: 2rem; }
 .eu-hero img { display: block; width: 100%; max-width: 560px; height: auto; }
 .legal .eu-note { margin-top: 2rem; font-size: .875rem; color: var(--muted); }
 .eu-foot { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; margin-top: .5rem; padding-block: 1rem; border-top: 1px solid var(--line); }
-.eu-foot img { display: block; height: 40px; width: auto; max-width: none; }
-/* Sfondo pieno dietro le parti trasparenti: le forme decorative dello sfondo non passano sotto i loghi */
-.eu-foot img, .eu-hero img { background: var(--bg); }
-@media (max-width: 479px) { .eu-foot img { height: 64px; } }
+.eu-foot img { display: block; height: 48px; width: auto; max-width: none; }
+@media (max-width: 519px) { .eu-foot img { height: 64px; } }
 .eu-foot p { flex: 1 1 18rem; }
 .site-foot .eu-foot p a { display: inline; min-height: 0; min-width: 0; text-decoration: underline; text-underline-offset: .2em; }
 .legal ~ .site-foot { padding-bottom: 2rem; }
